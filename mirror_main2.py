@@ -104,7 +104,7 @@ class voiceThread(QThread):
 
         # ---- mimo初始化配置 ----
         client = OpenAI(
-            api_key="tp-cllfveyuq2594jxuagw7gec3zvdpkm3xqh61k3wrfjym52fn",
+            api_key="",
             base_url="https://token-plan-cn.xiaomimimo.com/v1",
             timeout=30.0
         )
